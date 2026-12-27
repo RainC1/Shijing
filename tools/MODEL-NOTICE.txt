@@ -1,0 +1,27 @@
+拾景 · 可选的本地画面搜索模型
+Shijing · Optional offline image search model
+
+本目录中的 image.onnx 和 text.onnx 由拾景项目从 OFA-Sys 的 Chinese-CLIP RN50
+公开权重转换而来。模型在本机 Windows ML CPU 上运行，搜索结果由模型估计。
+移除或移开整个 Shijing.Model 文件夹即可停用此功能，普通查看、相似检索和查重不受影响。
+
+Chinese-CLIP RN50, OFA-Sys Team
+https://huggingface.co/OFA-Sys/chinese-clip-rn50
+Revision 717ba215769231e53b9b7c6b9d329b9cc5944418
+Original clip_cn_rn50.pt SHA-256
+b196ee3ee528b70be1158ab1aafb1d2f1c801ad2d9ffb3bae31b0d305f82fc88
+Model license as listed on the upstream model card: Apache License 2.0.
+See LICENSE-2.0.txt.
+
+Modified by the Shijing project, 2026-12-26.
+The checkpoint has been converted into two ONNX graphs with static inputs,
+folded batch normalization, single-query visual attention pooling and
+half-precision storage for large floating-point constants. Inference uses
+float32 arithmetic. The checkpoint has not been trained on user photos.
+
+Vocabulary and architecture reference
+https://github.com/OFA-Sys/Chinese-CLIP
+Revision 31863c707501bf1605d36842f43deb78793dbc5d
+cn_clip/clip/vocab.txt is distributed unchanged. See MIT-LICENSE.txt.
+Paper: Yang et al., Chinese CLIP: Contrastive Vision-Language Pretraining in Chinese
+https://arxiv.org/abs/2211.01335
