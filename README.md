@@ -73,6 +73,22 @@
 
 窗口测试会使用系统壁纸和模拟数据。完整覆盖需要 Windows 示例壁纸、中文识别语言及模型文件。测试输出位于 `obj\qa`。单独的历史版本对比和迁移脚本还需要对应旧版便携包。打包脚本只收录指定程序、说明、许可、模型和样图，逐文件校验后输出压缩包。
 
+## 参考过的 GitHub 项目
+
+设计拾景时参考了下列项目的说明、更新记录、公开问题和部分源码。表中记录的是调研时关注的操作，实际随拾景分发的字体和模型列在下一节。
+
+| 使用场景 | 参考项目 | 关注的细节 |
+| --- | --- | --- |
+| 打开与翻图 | [JarkViewer](https://github.com/jark006/JarkViewer) · [FlyPhotos](https://github.com/riyasy/FlyPhotos) · [PicView](https://github.com/Ruben2776/PicView) | 先显示当前图片，预读相邻图片，快速反向翻页时保持文件名与画面一致。 |
+| 缩放与预览 | [Tiefsee](https://github.com/hbl917070/Tiefsee4) · [ImageGlass](https://github.com/d2phap/ImageGlass) · [qView](https://github.com/jurplel/qView) · [QuickLook](https://github.com/QL-Win/QuickLook) | 光标附近缩放、简洁工具栏、快捷预览和返回原位置。 |
+| 对比与筛片 | [Lap](https://github.com/julyx10/lap) · [nomacs](https://github.com/nomacs/nomacs) | 固定参考照片、同步缩放平移、独立查看局部和标星。 |
+| 图库与标签 | [LibrePhotos](https://github.com/LibrePhotos/librephotos) · [TagStudio](https://github.com/TagStudioDev/TagStudio) | 选择要收录的目录，用相册和标签组织原地保存的素材。 |
+| 按内容找图 | [Local Photo Search](https://github.com/zkwi/local-photo-search) · [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | 用一句话描述画面，用一张图寻找相似照片，或通过截图中的文字查找。 |
+| 素材检索调研 | [Diffusion Toolkit](https://github.com/RupertAvery/DiffusionToolkit) · [Infinite Image Browsing](https://github.com/zanllp/infinite-image-browsing) | 调研生成图元数据、提示词和分组比较。拾景 v1.2 尚未提供生成参数检索。 |
+| 漫画与长图 | [NeeView](https://github.com/neelabo/NeeView) · [OpenComic](https://github.com/ollm/OpenComic) · [SumatraPDF](https://github.com/sumatrapdfreader/sumatrapdf) | 把目录或压缩包当作书，支持双页、左右翻页、连续滚动、书签与续读。 |
+
+后续界面设计还参考了 [Files](https://github.com/files-community/Files) 的[布局切换方式](https://www.files.community/docs/features/layout-picker)，并用 [Noto CJK](https://github.com/notofonts/noto-cjk) 比较中文黑体和宋体的显示效果。感谢这些项目的维护者和贡献者。
+
 ## 第三方组件
 
 | 组件 | 用途与说明 |
