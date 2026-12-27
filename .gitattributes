@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.ttf binary
+# Keep the licensed font's original, hash-checked notice verbatim.
+assets/LXGW975Yuan/OFL.txt -text -whitespace
